@@ -2,4 +2,4 @@ coverage==7.16.1
 mypy==2.3.1
 pip-audit==2.10.1
 ruff==0.16.8
-types-pyperclip==1.11.0.20260508
+types-pyperclip==1.11.0.20261216
